@@ -50,5 +50,5 @@ The full report includes a correlation heatmap, portfolio weights, the efficient
 Past performance does not predict future results. One train/test split is not conclusive, and the sample is small and survivorship-biased (today's large companies). Results exclude transaction costs and taxes.
 
 ## Author
-Shivam Soni | GitHub(https://github.com/ShivamSoni2003) | LinkedIn(https://www.linkedin.com/in/YOUR-PROFILE)
+Shivam Soni | [GitHub](https://github.com/ShivamSoni2003) | [LinkedIn](https://www.linkedin.com/in/shivam-soni-7a8250204)
 

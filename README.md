@@ -2,7 +2,7 @@
 
 **Question:** Does a diversified, optimized portfolio deliver better risk-adjusted returns than the S&P 500?
 
-**[View the full report with charts](https://Shivamsoni2003 (Shivamsoni2003).github.io/portfolio-risk-return-analysis/portfolio_analysis.html)**
+**[View the full report with charts](https://ShivamSoni2003.github.io/portfolio-risk-return-analysis/portfolio_analysis.html)**
 
 ## Overview
 I built three portfolios from 10 large-cap U.S. stocks across five sectors, set their weights using 2015-2020 data, and tested how they performed out of sample in 2021-2025 against the S&P 500 (SPY).
